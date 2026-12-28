@@ -42,7 +42,3 @@ These are posted after the event closed. Each write-up covers one challenge: the
 |---|---|---|
 | [Relic Duel (hard / Oracle)](web/relic-duel.md) | — | A reveal-timing desync in a WebSocket card game, cracked from the WASM |
 | [When the Oracle is Sus](web/oracle-is-sus.md) | — | A hex-decode oracle, and a lesson in not overthinking |
-
-## A note on tooling
-
-idktheCTF allowed AI assistance as long as the player directed the solve, and banned fully autonomous solving. I used AI (Claude) heavily for scripting, reversing, and reasoning through these, with me driving the direction and running the final steps. These write-ups are written from my own solve notes.
